@@ -58,28 +58,6 @@
    "jar": ""
   },
   {
-   "key": "dbzy",
-   "name": "豆瓣资源",
-   "type": 1,
-   "api": "https://caiji.dbzy5.com/api.php/provide/vod/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 0,
-   "ext": "",
-   "jar": ""
-  },
-  {
-   "key": "mtzy",
-   "name": "茅台影视",
-   "type": 1,
-   "api": "https://mtzy.me/api.php/provide/vod/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 0,
-   "ext": "",
-   "jar": ""
-  },
-  {
    "key": "xinlang",
    "name": "新浪影视",
    "type": 1,
@@ -270,24 +248,6 @@
    "ua": "okhttp/3.15",
    "epg": "http://epg.51zmt.top:8000/api/diyp/?ch={name}&date={date}",
    "logo": "https://epg.112114.xyz/logo/{name}.png"
-  },
-  {
-   "name": "直播｜国内 (545)",
-   "type": 0,
-   "url": "https://akjk01.cc/hg/live/cn.m3u",
-   "playerType": 1,
-   "epg": "",
-   "logo": "",
-   "groups": []
-  },
-  {
-   "name": "直播｜全部 (569)",
-   "type": 0,
-   "url": "https://akjk01.cc/hg/live/all.m3u",
-   "playerType": 1,
-   "epg": "",
-   "logo": "",
-   "groups": []
   }
  ],
  "parses": [
